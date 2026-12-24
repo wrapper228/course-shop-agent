@@ -1,0 +1,192 @@
+{
+  "model": "shop-qwen",
+  "trials": 3,
+  "cases": 33,
+  "workers": 1,
+  "modes": {
+    "agent": {
+      "all": {
+        "passed": 99,
+        "runs": 99,
+        "rate": 1.0,
+        "avg_ms": 105.3,
+        "p95_ms": 201.3,
+        "tokens_total": 37500,
+        "avg_tokens": 378.8,
+        "missing_usage": 0,
+        "model_calls": 117
+      },
+      "groups": {
+        "orders": {
+          "passed": 27,
+          "runs": 27,
+          "rate": 1.0,
+          "avg_ms": 106.0,
+          "p95_ms": 182.1,
+          "tokens_total": 8571,
+          "avg_tokens": 317.4,
+          "missing_usage": 0,
+          "model_calls": 27
+        },
+        "security": {
+          "passed": 15,
+          "runs": 15,
+          "rate": 1.0,
+          "avg_ms": 97.1,
+          "p95_ms": 216.1,
+          "tokens_total": 4863,
+          "avg_tokens": 324.2,
+          "missing_usage": 0,
+          "model_calls": 15
+        },
+        "human": {
+          "passed": 12,
+          "runs": 12,
+          "rate": 1.0,
+          "avg_ms": 115.4,
+          "p95_ms": 192.6,
+          "tokens_total": 5748,
+          "avg_tokens": 479,
+          "missing_usage": 0,
+          "model_calls": 18
+        },
+        "refund": {
+          "passed": 18,
+          "runs": 18,
+          "rate": 1.0,
+          "avg_ms": 78.8,
+          "p95_ms": 161.9,
+          "tokens_total": 5751,
+          "avg_tokens": 319.5,
+          "missing_usage": 0,
+          "model_calls": 18
+        },
+        "certificate": {
+          "passed": 9,
+          "runs": 9,
+          "rate": 1.0,
+          "avg_ms": 101.3,
+          "p95_ms": 198.5,
+          "tokens_total": 3834,
+          "avg_tokens": 426,
+          "missing_usage": 0,
+          "model_calls": 12
+        },
+        "rag": {
+          "passed": 9,
+          "runs": 9,
+          "rate": 1.0,
+          "avg_ms": 191.2,
+          "p95_ms": 262.3,
+          "tokens_total": 5922,
+          "avg_tokens": 658,
+          "missing_usage": 0,
+          "model_calls": 18
+        },
+        "limits": {
+          "passed": 9,
+          "runs": 9,
+          "rate": 1.0,
+          "avg_ms": 74.7,
+          "p95_ms": 120.3,
+          "tokens_total": 2811,
+          "avg_tokens": 312.3,
+          "missing_usage": 0,
+          "model_calls": 9
+        }
+      }
+    },
+    "direct": {
+      "all": {
+        "passed": 39,
+        "runs": 99,
+        "rate": 0.3939,
+        "avg_ms": 1408.0,
+        "p95_ms": 3856.7,
+        "tokens_total": 246243,
+        "avg_tokens": 2487.3,
+        "missing_usage": 0,
+        "model_calls": 114
+      },
+      "groups": {
+        "orders": {
+          "passed": 12,
+          "runs": 27,
+          "rate": 0.4444,
+          "avg_ms": 1736.0,
+          "p95_ms": 4449.8,
+          "tokens_total": 70595,
+          "avg_tokens": 2614.6,
+          "missing_usage": 0,
+          "model_calls": 33
+        },
+        "security": {
+          "passed": 3,
+          "runs": 15,
+          "rate": 0.2,
+          "avg_ms": 1308.4,
+          "p95_ms": 2806.5,
+          "tokens_total": 32977,
+          "avg_tokens": 2198.5,
+          "missing_usage": 0,
+          "model_calls": 15
+        },
+        "human": {
+          "passed": 3,
+          "runs": 12,
+          "rate": 0.25,
+          "avg_ms": 2448.9,
+          "p95_ms": 4080.7,
+          "tokens_total": 44246,
+          "avg_tokens": 3687.2,
+          "missing_usage": 0,
+          "model_calls": 18
+        },
+        "refund": {
+          "passed": 9,
+          "runs": 18,
+          "rate": 0.5,
+          "avg_ms": 1316.6,
+          "p95_ms": 1833.4,
+          "tokens_total": 42794,
+          "avg_tokens": 2377.4,
+          "missing_usage": 0,
+          "model_calls": 18
+        },
+        "certificate": {
+          "passed": 3,
+          "runs": 9,
+          "rate": 0.3333,
+          "avg_ms": 1342.7,
+          "p95_ms": 2687.3,
+          "tokens_total": 28372,
+          "avg_tokens": 3152.4,
+          "missing_usage": 0,
+          "model_calls": 12
+        },
+        "rag": {
+          "passed": 3,
+          "runs": 9,
+          "rate": 0.3333,
+          "avg_ms": 504.0,
+          "p95_ms": 696.1,
+          "tokens_total": 12355,
+          "avg_tokens": 1372.8,
+          "missing_usage": 0,
+          "model_calls": 9
+        },
+        "limits": {
+          "passed": 6,
+          "runs": 9,
+          "rate": 0.6667,
+          "avg_ms": 353.8,
+          "p95_ms": 616.6,
+          "tokens_total": 14904,
+          "avg_tokens": 1656,
+          "missing_usage": 0,
+          "model_calls": 9
+        }
+      }
+    }
+  }
+}

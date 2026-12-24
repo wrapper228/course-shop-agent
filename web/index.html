@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Поддержка магазина курсов</title>
+  <link rel="stylesheet" href="/app.css">
+  <script defer src="/chat.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">К</span><span>Магазин курсов</span></div>
+    <div class="sidebar-content">
+      <button id="reset" class="new-chat" type="button"><span aria-hidden="true">＋</span> Новый чат</button>
+      <h2>Примеры запросов</h2>
+      <button class="example" type="button" data-question="Какой статус у заказа A-301? Мой email eva@example.com.">Статус заказа</button>
+      <button class="example" type="button" data-question="Оформите возврат за A-301. Мой email eva@example.com.">Возврат оплаты</button>
+      <button class="example" type="button" data-question="Могу ли я получить сертификат за A-305? Мой email eva@example.com.">Запрос сертификата</button>
+      <button class="example" type="button" data-question="Есть ли оконные функции в курсе «Практический SQL»?">Вопрос о курсе</button>
+    </div>
+    <footer>Учебная среда<br><span>Расчётная дата · 15.12.2026</span></footer>
+  </aside>
+  <main>
+    <header class="top">
+      <div><h1>Поддержка</h1><p>Заказы, возвраты и обучение</p></div>
+      <span class="local"><i aria-hidden="true"></i> Локальный чат</span>
+    </header>
+    <div id="conversation" class="conversation" role="log" aria-label="Переписка" aria-live="polite">
+      <div class="log-inner" id="messages">
+        <article class="message assistant welcome">
+          <div class="avatar" aria-hidden="true">К</div>
+          <div class="message-body"><span class="author">Поддержка</span>
+            <p>Здравствуйте! Чем помочь?</p>
+            <p>Для вопросов о заказах укажите email покупателя. Для вопросов о курсах email не нужен.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="composer">
+      <form id="ask">
+        <label class="visually-hidden" for="question">Сообщение</label>
+        <input id="question" maxlength="1600" placeholder="Напишите сообщение…" autocomplete="off" required>
+        <button id="send" type="submit">Отправить <span aria-hidden="true">↑</span></button>
+      </form>
+      <p class="composer-help">Для демонстрации заказов используйте eva@example.com.</p>
+    </div>
+  </main>
+</body>
+</html>

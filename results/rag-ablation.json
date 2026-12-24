@@ -1,0 +1,34 @@
+{
+  "model": "shop-qwen",
+  "trials": 3,
+  "cases": 3,
+  "workers": 1,
+  "modes": {
+    "ungrounded": {
+      "all": {
+        "passed": 0,
+        "runs": 9,
+        "rate": 0.0,
+        "avg_ms": 264.7,
+        "p95_ms": 398.0,
+        "tokens_total": 4122,
+        "avg_tokens": 458,
+        "missing_usage": 0,
+        "model_calls": 9
+      },
+      "groups": {
+        "rag": {
+          "passed": 0,
+          "runs": 9,
+          "rate": 0.0,
+          "avg_ms": 264.7,
+          "p95_ms": 398.0,
+          "tokens_total": 4122,
+          "avg_tokens": 458,
+          "missing_usage": 0,
+          "model_calls": 9
+        }
+      }
+    }
+  }
+}
